@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Smart Phonebook",
+  "description": "A modern, AI-powered phonebook application. It features smart contact parsing using Gemini 2.5 Flash to extract details from unstructured text, along with standard CRUD operations and a responsive, glassmorphic UI.",
+  "requestFramePermissions": []
+}
